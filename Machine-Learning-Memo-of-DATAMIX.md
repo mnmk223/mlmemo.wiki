@@ -15,7 +15,6 @@ sample code:
 # Modeling
 ## step 3. choose a model
 ### supervised machine learning
-sample code:
 * regression
 
 * classification
@@ -26,7 +25,6 @@ sample code:
 # Evaluation
 ## step 4. evaluate the model
 ### supervised machine learning
-sample code:
 * regression
 
 * classification
